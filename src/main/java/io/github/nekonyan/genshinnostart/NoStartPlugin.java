@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Copyright (c) 2026 Neko520nya
+// See LICENSE for the No Capture exclusion and TDM rights reservation.
+
 package io.github.nekonyan.genshinnostart;
 
 import com.xuncorp.spw.workshop.api.PluginContext;
